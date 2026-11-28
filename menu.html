@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu | Group 6 Cafeteria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">🍽️</span>
+        <span>GROUP 6 <small>CAFETERIA</small></span>
+    </a>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Our Menu</a>
+        <a href="cart.html">My Cart <span id="cart-count">0</span></a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="menu-banner">
+        <h1>Explore Our Delicious Menu</h1>
+        <p>Discover 200 delicious meals, snacks and refreshing drinks.</p>
+    </section>
+
+    <section class="menu-section">
+        <div class="menu-heading">
+            <h2>Our Food Collection</h2>
+            <p>Fresh meals. Great taste. Affordable prices.</p>
+        </div>
+
+        <input
+            type="search"
+            id="search-input"
+            placeholder="Search for your favourite food..."
+            aria-label="Search food"
+        >
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="All">All Foods</button>
+            <button class="filter-btn" data-category="Breakfast">Breakfast</button>
+            <button class="filter-btn" data-category="Lunch">Lunch</button>
+            <button class="filter-btn" data-category="Fast Food">Fast Food</button>
+            <button class="filter-btn" data-category="Snacks">Snacks</button>
+            <button class="filter-btn" data-category="Drinks">Drinks</button>
+        </div>
+
+        <div id="food-count"></div>
+
+        <div id="food-container" class="food-grid">
+            <p>Loading delicious meals...</p>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <h2>GROUP 6 CAFETERIA</h2>
+    <p>Fresh Food. Great Taste. Better Experience.</p>
+    <p class="copyright">© 2026 Group 6 Cafeteria. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
